@@ -1,36 +1,26 @@
 {
   "project_info": {
-    "project_number": "748248494125",
-    "project_id": "college-management-c8080",
-    "storage_bucket": "college-management-c8080.appspot.com"
+    "project_number": "171901804306",
+    "project_id": "college-companion-app-37a71",
+    "storage_bucket": "college-companion-app-37a71.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:748248494125:android:0890038d256fffa4cd08a4",
+        "mobilesdk_app_id": "1:171901804306:android:9f614377af994437111dcb",
         "android_client_info": {
           "package_name": "com.example.college_management"
         }
       },
-      "oauth_client": [
-        {
-          "client_id": "748248494125-u0gj715bdpt9mpg9ohkvkq7s22fte6go.apps.googleusercontent.com",
-          "client_type": 3
-        }
-      ],
+      "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyCIkjYgUTluSeZKuX9HJ_5I3aEPdM04Zog"
+          "current_key": "AIzaSyCZC_CVCSxQYooHS1-mFX2PKfgzisbS8_Q"
         }
       ],
       "services": {
         "appinvite_service": {
-          "other_platform_oauth_client": [
-            {
-              "client_id": "748248494125-u0gj715bdpt9mpg9ohkvkq7s22fte6go.apps.googleusercontent.com",
-              "client_type": 3
-            }
-          ]
+          "other_platform_oauth_client": []
         }
       }
     }

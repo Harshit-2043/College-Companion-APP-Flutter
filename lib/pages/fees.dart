@@ -11,12 +11,14 @@ class FeePage extends StatelessWidget{
 
   ScrollController controller = ScrollController();
 
+  FeePage({Key? key}) : super(key: key);
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-        backgroundColor: Color.fromARGB(255, 222, 238, 250),
+        backgroundColor: const Color.fromARGB(255, 222, 238, 250),
         appBar: PreferredSize(
-          preferredSize: Size.fromHeight(50.0),
+          preferredSize: const Size.fromHeight(50.0),
           child: AppBar(
           leading: InkWell(
           onTap: () {
@@ -24,30 +26,30 @@ class FeePage extends StatelessWidget{
                       return Home();
                    }));
                    },
-            child: Icon(Icons.arrow_back, size: 30,),
+            child: const Icon(Icons.arrow_back, size: 30,),
           ),
-            title: Text(title, style: TextStyle(fontSize: 20),),
+            title: Text(title, style: const TextStyle(fontSize: 20),),
             centerTitle: true,
             elevation: 0,
-            backgroundColor: Color(0xff002c51),
+            backgroundColor: const Color(0xff002c51),
           ),
         ),
         body: Scrollbar(
           child: ListView.builder(
               itemCount: semesters.length,
               itemBuilder: (context, index){
-                return ExpansionTile(title: Text(semesters[index],style: TextStyle(fontSize: 20,fontWeight: FontWeight.bold),),
+                return ExpansionTile(title: Text(semesters[index],style: const TextStyle(fontSize: 20,fontWeight: FontWeight.bold),),
                   children: <Widget>[
-                    Padding(padding: EdgeInsets.all(10),
-                      child:Text(semesters[index], style: TextStyle(fontSize: 18),textAlign: TextAlign.left),
+                    Padding(padding: const EdgeInsets.all(10),
+                      child:Text(semesters[index], style: const TextStyle(fontSize: 18),textAlign: TextAlign.left),
                     ),
-                    Padding(padding: EdgeInsets.all(10),
+                    const Padding(padding: EdgeInsets.all(10),
                       child:Text("Total Fees: 1,12,600", style: TextStyle(fontSize: 18),textAlign: TextAlign.left),
                     ),
-                    Padding(padding: EdgeInsets.all(10),
+                    const Padding(padding: EdgeInsets.all(10),
                       child:Text("Received Fees: ", style: TextStyle(fontSize: 18),textAlign: TextAlign.left),
                     ),
-                    Padding(padding: EdgeInsets.all(10),
+                    const Padding(padding: EdgeInsets.all(10),
                       child:Text("Pending Fees: " , style: TextStyle(fontSize: 18),textAlign: TextAlign.left),
                     ),
                   ],

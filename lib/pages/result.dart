@@ -4,13 +4,15 @@ import 'package:college_management/screens/home/home.dart';
 import 'result_detail.dart' show DetailsPage;
 
 class Result extends StatelessWidget {
+  const Result({Key? key}) : super(key: key);
+
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
         home:Scaffold(
           appBar: PreferredSize(
-            preferredSize: Size.fromHeight(50.0),
+            preferredSize: const Size.fromHeight(50.0),
             child: AppBar(
               leading: InkWell(
                 onTap: () {
@@ -18,15 +20,15 @@ class Result extends StatelessWidget {
                     return Home();
                   }));
                 },
-                child: Icon(Icons.arrow_back, size: 30,),
+                child: const Icon(Icons.arrow_back, size: 30,),
               ),
-              title: Text(
+              title: const Text(
                 'Student Result',
                 style: TextStyle(fontSize: 20),
               ),
               centerTitle: true,
               elevation: 0,
-              backgroundColor:  Color(0xff002c51),
+              backgroundColor:  const Color(0xff002c51),
             ),
           ),
           body: Scrollbar(child: _buildListView(context)),
@@ -42,7 +44,7 @@ class Result extends StatelessWidget {
           child: ListTile(
             title: Text('Semester ${index+1}'),
             trailing: IconButton(
-              icon: Icon(Icons.arrow_forward),
+              icon: const Icon(Icons.arrow_forward),
               onPressed: () {
                 Navigator.push(
                     context,

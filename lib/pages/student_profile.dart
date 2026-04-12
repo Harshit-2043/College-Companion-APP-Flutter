@@ -3,6 +3,8 @@ import 'package:college_management/screens/home/home.dart';
 import 'package:flutter/material.dart';
 
 class StudentProfile extends StatefulWidget {
+  const StudentProfile({Key? key}) : super(key: key);
+
 
   @override
   _StudentProfileState createState() => _StudentProfileState();
@@ -13,7 +15,7 @@ class _StudentProfileState extends State<StudentProfile> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: PreferredSize(
-        preferredSize: Size.fromHeight(50),
+        preferredSize: const Size.fromHeight(50),
         child: AppBar(
           leading: InkWell(
             onTap: () {
@@ -21,11 +23,11 @@ class _StudentProfileState extends State<StudentProfile> {
                 return Home();
               }));
             },
-            child: Icon(Icons.arrow_back, size: 30,),
+            child: const Icon(Icons.arrow_back, size: 30,),
           ),
-          backgroundColor: Color(0xff002c51),
+          backgroundColor: const Color(0xff002c51),
           centerTitle: true,
-          title: Text(
+          title: const Text(
             'STUDENT PROFILE',
             style: TextStyle(fontSize: 20),
           ),
@@ -36,27 +38,27 @@ class _StudentProfileState extends State<StudentProfile> {
             children: [
 
               _getHeader(),
-              SizedBox(
+              const SizedBox(
                 height: 10,
               ),
               _profileName("STUDENT NAME"),
-              SizedBox(
+              const SizedBox(
                 height: 14,
               ),
               _heading("Personal Details"),
-              SizedBox(
+              const SizedBox(
                 height: 6,
               ),
               _detailsCard(),
-              SizedBox(
+              const SizedBox(
                 height: 6,
               ),
               _heading("Counsellor Details"),
-              SizedBox(
+              const SizedBox(
                 height: 6,
               ),
               _counsellorCard(),
-              Spacer(),
+              const Spacer(),
               logoutButton()
             ],
           )),
@@ -72,7 +74,7 @@ class _StudentProfileState extends State<StudentProfile> {
           child: Container(
             height: 100,
             width: 100,
-            decoration: BoxDecoration(
+            decoration: const BoxDecoration(
               //borderRadius: BorderRadius.all(Radius.circular(10.0)),
                 shape: BoxShape.circle,
                 image: DecorationImage(
@@ -88,12 +90,12 @@ class _StudentProfileState extends State<StudentProfile> {
   }
 
   Widget _profileName(String name) {
-    return Container(
+    return SizedBox(
       width: MediaQuery.of(context).size.width * 0.80, //80% of width,
       child: Center(
         child: Text(
           name,
-          style: TextStyle(
+          style: const TextStyle(
               color: Colors.black, fontSize: 24, fontWeight: FontWeight.w800),
         ),
       ),
@@ -101,18 +103,18 @@ class _StudentProfileState extends State<StudentProfile> {
   }
 
   Widget _heading(String heading) {
-    return Container(
+    return SizedBox(
       width: MediaQuery.of(context).size.width * 0.80, //80% of width,
       child: Text(
         heading,
-        style: TextStyle(fontSize: 16),
+        style: const TextStyle(fontSize: 16),
       ),
     );
   }
 
   Widget _detailsCard() {
-    return Padding(
-      padding: const EdgeInsets.all(8.0),
+    return const Padding(
+      padding: EdgeInsets.all(8.0),
       child: Card(
         elevation: 4,
         child: Column(
@@ -158,8 +160,8 @@ class _StudentProfileState extends State<StudentProfile> {
 
   // ignore: non_constant_identifier_names
   Widget _counsellorCard() {
-    return Padding(
-      padding: const EdgeInsets.all(8.0),
+    return const Padding(
+      padding: EdgeInsets.all(8.0),
       child: Card(
         elevation: 4,
         child: Column(
@@ -195,9 +197,9 @@ class _StudentProfileState extends State<StudentProfile> {
     return InkWell(
       onTap: () {},
       child: Container(
-          color:  Color(0xff002c51),
-          child: Padding(
-            padding: const EdgeInsets.all(10.0),
+          color:  const Color(0xff002c51),
+          child: const Padding(
+            padding: EdgeInsets.all(10.0),
             child: Row(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [

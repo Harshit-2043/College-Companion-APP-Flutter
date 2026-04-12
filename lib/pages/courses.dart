@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
 class Courses extends StatefulWidget {
-  Courses({Key? key}) : super(key: key);
+  const Courses({Key? key}) : super(key: key);
 
   @override
   State<Courses> createState() => _CoursesState();
@@ -28,56 +28,56 @@ var date = ['20/02/2023', '15/03/2023', '13/04/2023', '14/05/2023', '25/06/2023'
 
   @override
   Widget build(BuildContext context) {
-    return new Scaffold(
+    return Scaffold(
       resizeToAvoidBottomInset: false,
       backgroundColor: Colors.grey[200],
       appBar: AppBar(
         // Here we take the value from the MyHomePage object that was created by
         // the App.build method, and use it to set our appbar title.
-        title: Text("DASHBORD"),
+        title: const Text("DASHBORD"),
       ),
-      body: new Column(children: <Widget>[
-        new Padding(
-          padding: new EdgeInsets.all(0.0),
-          child: new PhysicalModel(
+      body: Column(children: <Widget>[
+        Padding(
+          padding: const EdgeInsets.all(0.0),
+          child: PhysicalModel(
             color: Colors.white,
             elevation: 3.0,
-            child: new TextField(
+            child: TextField(
               // controller: _controller,
               // onSubmitted: handleTextInputSubmit,
-              decoration: new InputDecoration(
-                  hintText: 'Find course ', icon: new Icon(Icons.search)),
+              decoration: InputDecoration(
+                  hintText: 'Find course ', icon: const Icon(Icons.search)),
             ),
           ),
         ),
-        new Expanded(
-          child: new ListView.builder(
+        Expanded(
+          child: ListView.builder(
                       itemCount: event_name.length,
-                      padding: new EdgeInsets.all(8.0),
+                      padding: const EdgeInsets.all(8.0),
                       itemBuilder: (BuildContext context, int index) {
-                        return new Card(
+                        return Card(
                           elevation: 1.7,
-                          child: new Padding(
-                            padding: new EdgeInsets.all(10.0),
-                            child: new Column(
+                          child: Padding(
+                            padding: const EdgeInsets.all(10.0),
+                            child: Column(
                               children: [
-                                new Row(
+                                Row(
                                   children: <Widget>[
-                                    new Padding(
-                                      padding: new EdgeInsets.only(left: 4.0),
-                                      child: new Text(
+                                    Padding(
+                                      padding: const EdgeInsets.only(left: 4.0),
+                                      child: Text(
                                         "Date: ",
-                                        style: new TextStyle(
+                                        style: TextStyle(
                                           fontWeight: FontWeight.w400,
                                           color: Colors.grey[600],
                                         ),
                                       ),
                                     ),
-                                    new Padding(
-                                      padding: new EdgeInsets.all(5.0),
-                                      child: new Text(
+                                    Padding(
+                                      padding: const EdgeInsets.all(5.0),
+                                      child: Text(
                                         date[index],
-                                        style: new TextStyle(
+                                        style: TextStyle(
                                           
                                           fontWeight: FontWeight.w500,
                                           color: Colors.grey[700],
@@ -86,36 +86,36 @@ var date = ['20/02/2023', '15/03/2023', '13/04/2023', '14/05/2023', '25/06/2023'
                                     ),
                                   ],
                                 ),
-                                new Row(
+                                Row(
                                   children: [
-                                    new Expanded(
-                                      child: new GestureDetector(
-                                        child: new Column(
+                                    Expanded(
+                                      child: GestureDetector(
+                                        child: Column(
                                           crossAxisAlignment:
                                               CrossAxisAlignment.start,
                                           children: [
-                                            new Padding(
-                                              padding: new EdgeInsets.only(
+                                            Padding(
+                                              padding: const EdgeInsets.only(
                                                   left: 4.0,
                                                   right: 8.0,
                                                   bottom: 8.0,
                                                   top: 8.0),
-                                              child: new Text(
+                                              child: Text(
                                                 event_name[index],
-                                                style: new TextStyle(
+                                                style: const TextStyle(
                                                   fontSize: 20,
                                                   fontWeight: FontWeight.bold,
                                                 ),
                                               ),
                                             ),
-                                            new Padding(
-                                              padding: new EdgeInsets.only(
+                                            Padding(
+                                              padding: const EdgeInsets.only(
                                                   left: 4.0,
                                                   right: 4.0,
                                                   bottom: 4.0),
-                                              child: new Text(
+                                              child: Text(
                                                 description[index],
-                                                style: new TextStyle(
+                                                style: TextStyle(
                                                   color: Colors.grey[500],
                                                 ),
                                               ),
@@ -129,37 +129,37 @@ var date = ['20/02/2023', '15/03/2023', '13/04/2023', '14/05/2023', '25/06/2023'
                                         // },
                                       ),
                                     ),
-                                    new Column(
+                                    Column(
                                       children: <Widget>[
-                                        new Padding(
+                                        Padding(
                                           padding:
-                                              new EdgeInsets.only(top: 8.0),
-                                          child: new SizedBox(
+                                              const EdgeInsets.only(top: 8.0),
+                                          child: SizedBox(
                                             height: 100.0,
                                             width: 100.0,
-                                            child: new Image.network(images[index]),
+                                            child: Image.network(images[index]),
                                           ),
                                         ),
-                                        new Row(
+                                        Row(
                                           children: <Widget>[
-                                            new GestureDetector(
-                                              child: new Padding(
+                                            GestureDetector(
+                                              child: Padding(
                                                   padding:
-                                                      new EdgeInsets.symmetric(
+                                                      const EdgeInsets.symmetric(
                                                           vertical: 10.0,
                                                           horizontal: 5.0),
-                                                  child: Icon(
+                                                  child: const Icon(
                                                       Icons.share)),
                                               // onTap: () {
                                               //   share(data["articles"][index]
                                               //       ["url"]);
                                               // },
                                             ),
-                                            new GestureDetector(
-                                              child: new Padding(
+                                            GestureDetector(
+                                              child: Padding(
                                                   padding:
-                                                      new EdgeInsets.all(5.0),
-                                                  child: Icon(
+                                                      const EdgeInsets.all(5.0),
+                                                  child: const Icon(
                                                           Icons.bookmark)
                                                       ),
                                               // onTap: () {
@@ -167,11 +167,11 @@ var date = ['20/02/2023', '15/03/2023', '13/04/2023', '14/05/2023', '25/06/2023'
                                               //       data["articles"][index]);
                                               // },
                                             ),
-                                            new GestureDetector(
-                                              child: new Padding(
+                                            GestureDetector(
+                                              child: Padding(
                                                   padding:
-                                                      new EdgeInsets.all(5.0),
-                                                  child: Icon(
+                                                      const EdgeInsets.all(5.0),
+                                                  child: const Icon(
                                                       Icons.not_interested)),
                                               // onTap: () {
                                               //   _onRemoveSource(

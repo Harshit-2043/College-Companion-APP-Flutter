@@ -11,9 +11,9 @@ class UserDetails extends StatelessWidget {
       backgroundColor: Colors.blue[200],
       appBar: AppBar(
         backgroundColor: Colors.amber,
-        title: Text("CALLS"),
+        title: const Text("CALLS"),
         centerTitle: true,
-        actions: [Icon(Icons.more_vert)],
+        actions: const [Icon(Icons.more_vert)],
       ),
       body: Column(
         mainAxisAlignment: MainAxisAlignment.start,
@@ -33,8 +33,8 @@ class UserDetails extends StatelessWidget {
                             backgroundImage: AssetImage(user.imgUrl),
                             radius: 70,
                           ),
-                          Padding(
-                            padding: const EdgeInsets.only(top: 78.0, left: 1),
+                          const Padding(
+                            padding: EdgeInsets.only(top: 78.0, left: 1),
                             child: CircleAvatar(
                                 backgroundColor: Colors.white,
                                 child: Icon(Icons.edit)),
@@ -42,10 +42,10 @@ class UserDetails extends StatelessWidget {
                         ],
                       ),
                     ),
-                    SizedBox(
+                    const SizedBox(
                       height: 30,
                     ),
-                    Row(
+                    const Row(
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: [
                         CircleAvatar(
@@ -80,7 +80,7 @@ class UserDetails extends StatelessWidget {
                         SizedBox(height: 15),
                       ],
                     ),
-                    Divider(
+                    const Divider(
                       height: 30,
                       color: Colors.black,
                       endIndent: 5,
@@ -94,24 +94,24 @@ class UserDetails extends StatelessWidget {
               mainAxisAlignment: MainAxisAlignment.start,
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(
+                const Text(
                   "Name",
                   style: TextStyle(fontSize: 25, fontWeight: FontWeight.w300),
                 ),
                 Text(
                   user.name,
-                  style: TextStyle(fontSize: 25, fontWeight: FontWeight.bold),
+                  style: const TextStyle(fontSize: 25, fontWeight: FontWeight.bold),
                 ),
-                SizedBox(
+                const SizedBox(
                   height: 30,
                 ),
-                Text(
+                const Text(
                   "Contact",
                   style: TextStyle(fontSize: 25, fontWeight: FontWeight.w300),
                 ),
                 Text(
                   user.phoneNumber,
-                  style: TextStyle(fontSize: 25, fontWeight: FontWeight.bold),
+                  style: const TextStyle(fontSize: 25, fontWeight: FontWeight.bold),
                 ),
               ],
             ),

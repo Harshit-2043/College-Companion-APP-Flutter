@@ -5,13 +5,13 @@ import 'package:flutter/material.dart';
 class DetailsPage extends StatelessWidget {
 
   final int index;
-  DetailsPage(this.index);
+  const DetailsPage(this.index, {Key? key}) : super(key: key);
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
         appBar: PreferredSize(
-          preferredSize: Size.fromHeight(50.0),
+          preferredSize: const Size.fromHeight(50.0),
           child: AppBar(
             leading: InkWell(
               onTap: () {
@@ -19,15 +19,15 @@ class DetailsPage extends StatelessWidget {
                   return Result();
                 }));
               },
-              child: Icon(Icons.arrow_back, size: 30,),
+              child: const Icon(Icons.arrow_back, size: 30,),
             ),
-            title: Text(
+            title: const Text(
               'Result',
               style: TextStyle(fontSize: 20),
             ),
             centerTitle: true,
             elevation: 0,
-            backgroundColor:  Color(0xff002c51),
+            backgroundColor:  const Color(0xff002c51),
           ),
         ),
         body: Center(

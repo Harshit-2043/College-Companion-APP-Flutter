@@ -3,7 +3,7 @@ import 'package:college_management/pages/userDetail.dart';
 import 'package:flutter/material.dart';
 
 class contacts extends StatefulWidget {
-  contacts({Key? key}) : super(key: key);
+  const contacts({Key? key}) : super(key: key);
 
   @override
   State<contacts> createState() => _contactsState();
@@ -36,14 +36,14 @@ class _contactsState extends State<contacts> {
         backgroundColor: Colors.blue[100],
         appBar: AppBar(
           backgroundColor: Colors.blue,
-          title: Text("CALLS"),
+          title: const Text("CALLS"),
           centerTitle: true,
-          actions: [Icon(Icons.more_vert)],
+          actions: const [Icon(Icons.more_vert)],
         ),
         body: ListView(children: <Widget>[
-          IntrinsicWidth(
+          const IntrinsicWidth(
             child: Padding(
-              padding: const EdgeInsets.fromLTRB(25, 40, 10, 20),
+              padding: EdgeInsets.fromLTRB(25, 40, 10, 20),
               child: Row(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 mainAxisAlignment: MainAxisAlignment.start,
@@ -88,11 +88,11 @@ class _contactsState extends State<contacts> {
 
 class UserCard extends StatelessWidget {
   final User user;
-  UserCard({required this.user});
+  const UserCard({Key? key, required this.user}) : super(key: key);
   @override
   Widget build(BuildContext context) {
     return Card(
-      color: Color.fromRGBO(196, 196, 196, 1),
+      color: const Color.fromRGBO(196, 196, 196, 1),
       child: ListTile(
         onTap: () {
           Navigator.push(
@@ -105,12 +105,12 @@ class UserCard extends StatelessWidget {
         leading: CircleAvatar(backgroundImage: AssetImage(user.imgUrl)),
         title: Text(
           user.name,
-          style: TextStyle(
+          style: const TextStyle(
             fontWeight: FontWeight.bold,
           ),
         ),
         subtitle: Text(user.phoneNumber),
-        trailing: IntrinsicWidth(
+        trailing: const IntrinsicWidth(
           child: Row(
             mainAxisAlignment: MainAxisAlignment.end,
             children: [
