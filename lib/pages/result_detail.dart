@@ -3,9 +3,8 @@ import 'package:college_management/pages/result.dart';
 import 'package:flutter/material.dart';
 
 class DetailsPage extends StatelessWidget {
-
   final int index;
-  const DetailsPage(this.index, {Key? key}) : super(key: key);
+  const DetailsPage(this.index, {super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -16,10 +15,13 @@ class DetailsPage extends StatelessWidget {
             leading: InkWell(
               onTap: () {
                 Navigator.push(context, MaterialPageRoute(builder: (_) {
-                  return Result();
+                  return const Result();
                 }));
               },
-              child: const Icon(Icons.arrow_back, size: 30,),
+              child: const Icon(
+                Icons.arrow_back,
+                size: 30,
+              ),
             ),
             title: const Text(
               'Result',
@@ -27,13 +29,11 @@ class DetailsPage extends StatelessWidget {
             ),
             centerTitle: true,
             elevation: 0,
-            backgroundColor:  const Color(0xff002c51),
+            backgroundColor: const Color(0xFFD4A574),
           ),
         ),
         body: Center(
           child: Text('Result Semester - $index'),
-        )
-
-    );
+        ));
   }
 }
